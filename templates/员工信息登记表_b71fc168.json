@@ -1,0 +1,206 @@
+{
+  "template_id": "b71fc168",
+  "name": "员工信息登记表",
+  "description": "员工基础信息登记表示例模板",
+  "version": "1.0",
+  "reference_image": null,
+  "anchor_points": [
+    {
+      "src_x": 50,
+      "src_y": 50,
+      "ref_width": 1240,
+      "ref_height": 1754
+    },
+    {
+      "src_x": 1190,
+      "src_y": 50
+    },
+    {
+      "src_x": 1190,
+      "src_y": 1704
+    },
+    {
+      "src_x": 50,
+      "src_y": 1704
+    }
+  ],
+  "created_at": 1780796486.7561126,
+  "updated_at": 1780796486.757121,
+  "fields": [
+    {
+      "field_id": "541d6bf2",
+      "name": "填写日期",
+      "field_type": "date",
+      "description": "表单填写日期",
+      "bbox": {
+        "x": 100,
+        "y": 100,
+        "width": 150,
+        "height": 30,
+        "page": 0
+      },
+      "validation": {
+        "required": true,
+        "pattern": null,
+        "min_length": null,
+        "max_length": null,
+        "min_value": null,
+        "max_value": null,
+        "date_format": null,
+        "custom_rule": null
+      },
+      "default_value": null,
+      "options": []
+    },
+    {
+      "field_id": "68bc1f46",
+      "name": "姓名",
+      "field_type": "text",
+      "description": "员工姓名",
+      "bbox": {
+        "x": 100,
+        "y": 160,
+        "width": 200,
+        "height": 30,
+        "page": 0
+      },
+      "validation": {
+        "required": true,
+        "pattern": null,
+        "min_length": 2,
+        "max_length": 50,
+        "min_value": null,
+        "max_value": null,
+        "date_format": null,
+        "custom_rule": null
+      },
+      "default_value": null,
+      "options": []
+    },
+    {
+      "field_id": "658dd12c",
+      "name": "手机号码",
+      "field_type": "phone",
+      "description": "联系电话",
+      "bbox": {
+        "x": 100,
+        "y": 220,
+        "width": 180,
+        "height": 30,
+        "page": 0
+      },
+      "validation": {
+        "required": true,
+        "pattern": null,
+        "min_length": null,
+        "max_length": null,
+        "min_value": null,
+        "max_value": null,
+        "date_format": null,
+        "custom_rule": null
+      },
+      "default_value": null,
+      "options": []
+    },
+    {
+      "field_id": "06947241",
+      "name": "电子邮箱",
+      "field_type": "email",
+      "description": "工作邮箱",
+      "bbox": {
+        "x": 100,
+        "y": 280,
+        "width": 300,
+        "height": 30,
+        "page": 0
+      },
+      "validation": {
+        "required": true,
+        "pattern": null,
+        "min_length": null,
+        "max_length": null,
+        "min_value": null,
+        "max_value": null,
+        "date_format": null,
+        "custom_rule": null
+      },
+      "default_value": null,
+      "options": []
+    },
+    {
+      "field_id": "4f4a8ac0",
+      "name": "月薪",
+      "field_type": "number",
+      "description": "税前月薪（元）",
+      "bbox": {
+        "x": 100,
+        "y": 340,
+        "width": 150,
+        "height": 30,
+        "page": 0
+      },
+      "validation": {
+        "required": true,
+        "pattern": null,
+        "min_length": null,
+        "max_length": null,
+        "min_value": 0,
+        "max_value": 1000000,
+        "date_format": null,
+        "custom_rule": null
+      },
+      "default_value": null,
+      "options": []
+    },
+    {
+      "field_id": "4bf22adb",
+      "name": "备注",
+      "field_type": "text",
+      "description": "其他备注信息",
+      "bbox": {
+        "x": 100,
+        "y": 400,
+        "width": 500,
+        "height": 80,
+        "page": 0
+      },
+      "validation": {
+        "required": false,
+        "pattern": null,
+        "min_length": null,
+        "max_length": 500,
+        "min_value": null,
+        "max_value": null,
+        "date_format": null,
+        "custom_rule": null
+      },
+      "default_value": null,
+      "options": []
+    },
+    {
+      "field_id": "21933cb6",
+      "name": "已签署",
+      "field_type": "checkbox",
+      "description": "确认签署勾选框",
+      "bbox": {
+        "x": 100,
+        "y": 500,
+        "width": 30,
+        "height": 30,
+        "page": 0
+      },
+      "validation": {
+        "required": true,
+        "pattern": null,
+        "min_length": null,
+        "max_length": null,
+        "min_value": null,
+        "max_value": null,
+        "date_format": null,
+        "custom_rule": null
+      },
+      "default_value": null,
+      "options": []
+    }
+  ]
+}

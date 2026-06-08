@@ -1,0 +1,6 @@
+﻿review_id,document_path,template_name,field_name,current_value,expected_value,confidence,reason,error_code,created_at,reviewed,reviewed_by,reviewed_at,resolved_value,notes
+5f6e17b5-8ae,test_input\form_0.jpg,员工信息登记表,已签署,,,0.8,必填字段不能为空,required_missing,1780796588.033281,False,,,,
+0e07601a-b3d,test_input\form_1.jpg,员工信息登记表,已签署,,,0.8,必填字段不能为空,required_missing,1780796588.0966809,False,,,,
+d0b41cdd-7c7,test_input\form_2.jpg,员工信息登记表,已签署,,,0.8,必填字段不能为空,required_missing,1780796588.1621969,False,,,,
+b1c0cf24-08d,test_input\sample_form.jpg,员工信息登记表,已签署,,,0.55,必填字段不能为空,required_missing,1780796588.2232616,False,,,,
+daff1d1a-5fb,test_input\sample_form.jpg,员工信息登记表,已签署,,,0.55,识别置信度较低: 0.55 < 0.6,low_confidence,1780796588.2232616,False,,,,

@@ -1,0 +1,1387 @@
+{
+  "batch_id": "99506b32-759",
+  "total_count": 4,
+  "success_count": 4,
+  "failed_count": 0,
+  "success_rate": 1.0,
+  "duration_seconds": 0.2759537696838379,
+  "start_time": 1780796587.9483128,
+  "end_time": 1780796588.2242665,
+  "review_pending_count": 5,
+  "items": [
+    {
+      "image_path": "test_input\\form_0.jpg",
+      "template_name": "员工信息登记表",
+      "success": true,
+      "error_message": "",
+      "processing_time": 0.08496832847595215,
+      "ocr_result": {
+        "image_path": "test_input\\form_0.jpg",
+        "success": true,
+        "error_message": "",
+        "processing_time": 0.0,
+        "metadata": {
+          "preprocess_success": true,
+          "preprocess_error": ""
+        },
+        "text_boxes": [
+          {
+            "text": "表单标题",
+            "bbox": [
+              413,
+              30,
+              200,
+              40
+            ],
+            "confidence": 0.95,
+            "page": 0
+          },
+          {
+            "text": "2024-01-15",
+            "bbox": [
+              100,
+              100,
+              150,
+              30
+            ],
+            "confidence": 0.9,
+            "page": 0
+          },
+          {
+            "text": "张三",
+            "bbox": [
+              100,
+              160,
+              100,
+              30
+            ],
+            "confidence": 0.88,
+            "page": 0
+          },
+          {
+            "text": "13800138000",
+            "bbox": [
+              100,
+              220,
+              140,
+              30
+            ],
+            "confidence": 0.92,
+            "page": 0
+          },
+          {
+            "text": "zhangsan@example.com",
+            "bbox": [
+              100,
+              280,
+              220,
+              30
+            ],
+            "confidence": 0.85,
+            "page": 0
+          },
+          {
+            "text": "10000.00",
+            "bbox": [
+              100,
+              340,
+              120,
+              30
+            ],
+            "confidence": 0.91,
+            "page": 0
+          },
+          {
+            "text": "备注信息示例",
+            "bbox": [
+              100,
+              400,
+              300,
+              60
+            ],
+            "confidence": 0.78,
+            "page": 0
+          }
+        ],
+        "fields": [
+          {
+            "field_name": "填写日期",
+            "field_type": "date",
+            "value": "2024-01-15",
+            "raw_value": "2024-01-15",
+            "confidence": 0.9,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "2024-01-15",
+                "bbox": [
+                  100,
+                  100,
+                  150,
+                  30
+                ],
+                "confidence": 0.9,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "姓名",
+            "field_type": "text",
+            "value": "张三",
+            "raw_value": "张三",
+            "confidence": 0.88,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "张三",
+                "bbox": [
+                  100,
+                  160,
+                  100,
+                  30
+                ],
+                "confidence": 0.88,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "手机号码",
+            "field_type": "phone",
+            "value": "13800138000",
+            "raw_value": "13800138000",
+            "confidence": 0.92,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "13800138000",
+                "bbox": [
+                  100,
+                  220,
+                  140,
+                  30
+                ],
+                "confidence": 0.92,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "电子邮箱",
+            "field_type": "email",
+            "value": "zhangsan@example.com",
+            "raw_value": "zhangsan@example.com",
+            "confidence": 0.85,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "zhangsan@example.com",
+                "bbox": [
+                  100,
+                  280,
+                  220,
+                  30
+                ],
+                "confidence": 0.85,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "月薪",
+            "field_type": "number",
+            "value": "10000.00",
+            "raw_value": "10000.00",
+            "confidence": 0.91,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "10000.00",
+                "bbox": [
+                  100,
+                  340,
+                  120,
+                  30
+                ],
+                "confidence": 0.91,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "备注",
+            "field_type": "text",
+            "value": "备注信息示例",
+            "raw_value": "备注信息示例",
+            "confidence": 0.78,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "备注信息示例",
+                "bbox": [
+                  100,
+                  400,
+                  300,
+                  60
+                ],
+                "confidence": 0.78,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "已签署",
+            "field_type": "checkbox",
+            "value": null,
+            "raw_value": null,
+            "confidence": 0.8,
+            "checked": false,
+            "is_above_threshold": true,
+            "is_valid": false,
+            "text_boxes": []
+          }
+        ],
+        "key_value": {
+          "填写日期": "2024-01-15",
+          "姓名": "张三",
+          "手机号码": "13800138000",
+          "电子邮箱": "zhangsan@example.com",
+          "月薪": "10000.00",
+          "备注": "备注信息示例",
+          "已签署": false
+        }
+      },
+      "validation": {
+        "document_path": "test_input\\form_0.jpg",
+        "template_name": "员工信息登记表",
+        "is_valid": false,
+        "needs_review": true,
+        "overall_confidence": 0.8628571428571429,
+        "error_count": 1,
+        "warning_count": 0,
+        "processing_time": 0.0036191940307617188,
+        "metadata": {},
+        "fields": [
+          {
+            "field_name": "填写日期",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "姓名",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "手机号码",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "电子邮箱",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "月薪",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "备注",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "已签署",
+            "is_valid": false,
+            "needs_review": true,
+            "corrected_value": null,
+            "errors": [
+              {
+                "code": "required_missing",
+                "message": "必填字段不能为空",
+                "severity": "error",
+                "details": {}
+              }
+            ],
+            "warnings": []
+          }
+        ]
+      },
+      "key_value": {
+        "填写日期": "2024-01-15",
+        "姓名": "张三",
+        "手机号码": "13800138000",
+        "电子邮箱": "zhangsan@example.com",
+        "月薪": "10000.00",
+        "备注": "备注信息示例",
+        "已签署": false
+      }
+    },
+    {
+      "image_path": "test_input\\form_1.jpg",
+      "template_name": "员工信息登记表",
+      "success": true,
+      "error_message": "",
+      "processing_time": 0.0633997917175293,
+      "ocr_result": {
+        "image_path": "test_input\\form_1.jpg",
+        "success": true,
+        "error_message": "",
+        "processing_time": 0.0,
+        "metadata": {
+          "preprocess_success": true,
+          "preprocess_error": ""
+        },
+        "text_boxes": [
+          {
+            "text": "表单标题",
+            "bbox": [
+              413,
+              30,
+              200,
+              40
+            ],
+            "confidence": 0.95,
+            "page": 0
+          },
+          {
+            "text": "2024-01-15",
+            "bbox": [
+              100,
+              100,
+              150,
+              30
+            ],
+            "confidence": 0.9,
+            "page": 0
+          },
+          {
+            "text": "张三",
+            "bbox": [
+              100,
+              160,
+              100,
+              30
+            ],
+            "confidence": 0.88,
+            "page": 0
+          },
+          {
+            "text": "13800138000",
+            "bbox": [
+              100,
+              220,
+              140,
+              30
+            ],
+            "confidence": 0.92,
+            "page": 0
+          },
+          {
+            "text": "zhangsan@example.com",
+            "bbox": [
+              100,
+              280,
+              220,
+              30
+            ],
+            "confidence": 0.85,
+            "page": 0
+          },
+          {
+            "text": "10000.00",
+            "bbox": [
+              100,
+              340,
+              120,
+              30
+            ],
+            "confidence": 0.91,
+            "page": 0
+          },
+          {
+            "text": "备注信息示例",
+            "bbox": [
+              100,
+              400,
+              300,
+              60
+            ],
+            "confidence": 0.78,
+            "page": 0
+          }
+        ],
+        "fields": [
+          {
+            "field_name": "填写日期",
+            "field_type": "date",
+            "value": "2024-01-15",
+            "raw_value": "2024-01-15",
+            "confidence": 0.9,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "2024-01-15",
+                "bbox": [
+                  100,
+                  100,
+                  150,
+                  30
+                ],
+                "confidence": 0.9,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "姓名",
+            "field_type": "text",
+            "value": "张三",
+            "raw_value": "张三",
+            "confidence": 0.88,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "张三",
+                "bbox": [
+                  100,
+                  160,
+                  100,
+                  30
+                ],
+                "confidence": 0.88,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "手机号码",
+            "field_type": "phone",
+            "value": "13800138000",
+            "raw_value": "13800138000",
+            "confidence": 0.92,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "13800138000",
+                "bbox": [
+                  100,
+                  220,
+                  140,
+                  30
+                ],
+                "confidence": 0.92,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "电子邮箱",
+            "field_type": "email",
+            "value": "zhangsan@example.com",
+            "raw_value": "zhangsan@example.com",
+            "confidence": 0.85,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "zhangsan@example.com",
+                "bbox": [
+                  100,
+                  280,
+                  220,
+                  30
+                ],
+                "confidence": 0.85,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "月薪",
+            "field_type": "number",
+            "value": "10000.00",
+            "raw_value": "10000.00",
+            "confidence": 0.91,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "10000.00",
+                "bbox": [
+                  100,
+                  340,
+                  120,
+                  30
+                ],
+                "confidence": 0.91,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "备注",
+            "field_type": "text",
+            "value": "备注信息示例",
+            "raw_value": "备注信息示例",
+            "confidence": 0.78,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "备注信息示例",
+                "bbox": [
+                  100,
+                  400,
+                  300,
+                  60
+                ],
+                "confidence": 0.78,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "已签署",
+            "field_type": "checkbox",
+            "value": null,
+            "raw_value": null,
+            "confidence": 0.8,
+            "checked": false,
+            "is_above_threshold": true,
+            "is_valid": false,
+            "text_boxes": []
+          }
+        ],
+        "key_value": {
+          "填写日期": "2024-01-15",
+          "姓名": "张三",
+          "手机号码": "13800138000",
+          "电子邮箱": "zhangsan@example.com",
+          "月薪": "10000.00",
+          "备注": "备注信息示例",
+          "已签署": false
+        }
+      },
+      "validation": {
+        "document_path": "test_input\\form_1.jpg",
+        "template_name": "员工信息登记表",
+        "is_valid": false,
+        "needs_review": true,
+        "overall_confidence": 0.8628571428571429,
+        "error_count": 1,
+        "warning_count": 0,
+        "processing_time": 0.0,
+        "metadata": {},
+        "fields": [
+          {
+            "field_name": "填写日期",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "姓名",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "手机号码",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "电子邮箱",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "月薪",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "备注",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "已签署",
+            "is_valid": false,
+            "needs_review": true,
+            "corrected_value": null,
+            "errors": [
+              {
+                "code": "required_missing",
+                "message": "必填字段不能为空",
+                "severity": "error",
+                "details": {}
+              }
+            ],
+            "warnings": []
+          }
+        ]
+      },
+      "key_value": {
+        "填写日期": "2024-01-15",
+        "姓名": "张三",
+        "手机号码": "13800138000",
+        "电子邮箱": "zhangsan@example.com",
+        "月薪": "10000.00",
+        "备注": "备注信息示例",
+        "已签署": false
+      }
+    },
+    {
+      "image_path": "test_input\\form_2.jpg",
+      "template_name": "员工信息登记表",
+      "success": true,
+      "error_message": "",
+      "processing_time": 0.06551599502563477,
+      "ocr_result": {
+        "image_path": "test_input\\form_2.jpg",
+        "success": true,
+        "error_message": "",
+        "processing_time": 0.0,
+        "metadata": {
+          "preprocess_success": true,
+          "preprocess_error": ""
+        },
+        "text_boxes": [
+          {
+            "text": "表单标题",
+            "bbox": [
+              413,
+              30,
+              200,
+              40
+            ],
+            "confidence": 0.95,
+            "page": 0
+          },
+          {
+            "text": "2024-01-15",
+            "bbox": [
+              100,
+              100,
+              150,
+              30
+            ],
+            "confidence": 0.9,
+            "page": 0
+          },
+          {
+            "text": "张三",
+            "bbox": [
+              100,
+              160,
+              100,
+              30
+            ],
+            "confidence": 0.88,
+            "page": 0
+          },
+          {
+            "text": "13800138000",
+            "bbox": [
+              100,
+              220,
+              140,
+              30
+            ],
+            "confidence": 0.92,
+            "page": 0
+          },
+          {
+            "text": "zhangsan@example.com",
+            "bbox": [
+              100,
+              280,
+              220,
+              30
+            ],
+            "confidence": 0.85,
+            "page": 0
+          },
+          {
+            "text": "10000.00",
+            "bbox": [
+              100,
+              340,
+              120,
+              30
+            ],
+            "confidence": 0.91,
+            "page": 0
+          },
+          {
+            "text": "备注信息示例",
+            "bbox": [
+              100,
+              400,
+              300,
+              60
+            ],
+            "confidence": 0.78,
+            "page": 0
+          }
+        ],
+        "fields": [
+          {
+            "field_name": "填写日期",
+            "field_type": "date",
+            "value": "2024-01-15",
+            "raw_value": "2024-01-15",
+            "confidence": 0.9,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "2024-01-15",
+                "bbox": [
+                  100,
+                  100,
+                  150,
+                  30
+                ],
+                "confidence": 0.9,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "姓名",
+            "field_type": "text",
+            "value": "张三",
+            "raw_value": "张三",
+            "confidence": 0.88,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "张三",
+                "bbox": [
+                  100,
+                  160,
+                  100,
+                  30
+                ],
+                "confidence": 0.88,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "手机号码",
+            "field_type": "phone",
+            "value": "13800138000",
+            "raw_value": "13800138000",
+            "confidence": 0.92,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "13800138000",
+                "bbox": [
+                  100,
+                  220,
+                  140,
+                  30
+                ],
+                "confidence": 0.92,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "电子邮箱",
+            "field_type": "email",
+            "value": "zhangsan@example.com",
+            "raw_value": "zhangsan@example.com",
+            "confidence": 0.85,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "zhangsan@example.com",
+                "bbox": [
+                  100,
+                  280,
+                  220,
+                  30
+                ],
+                "confidence": 0.85,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "月薪",
+            "field_type": "number",
+            "value": "10000.00",
+            "raw_value": "10000.00",
+            "confidence": 0.91,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "10000.00",
+                "bbox": [
+                  100,
+                  340,
+                  120,
+                  30
+                ],
+                "confidence": 0.91,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "备注",
+            "field_type": "text",
+            "value": "备注信息示例",
+            "raw_value": "备注信息示例",
+            "confidence": 0.78,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "备注信息示例",
+                "bbox": [
+                  100,
+                  400,
+                  300,
+                  60
+                ],
+                "confidence": 0.78,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "已签署",
+            "field_type": "checkbox",
+            "value": null,
+            "raw_value": null,
+            "confidence": 0.8,
+            "checked": false,
+            "is_above_threshold": true,
+            "is_valid": false,
+            "text_boxes": []
+          }
+        ],
+        "key_value": {
+          "填写日期": "2024-01-15",
+          "姓名": "张三",
+          "手机号码": "13800138000",
+          "电子邮箱": "zhangsan@example.com",
+          "月薪": "10000.00",
+          "备注": "备注信息示例",
+          "已签署": false
+        }
+      },
+      "validation": {
+        "document_path": "test_input\\form_2.jpg",
+        "template_name": "员工信息登记表",
+        "is_valid": false,
+        "needs_review": true,
+        "overall_confidence": 0.8628571428571429,
+        "error_count": 1,
+        "warning_count": 0,
+        "processing_time": 0.0005061626434326172,
+        "metadata": {},
+        "fields": [
+          {
+            "field_name": "填写日期",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "姓名",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "手机号码",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "电子邮箱",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "月薪",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "备注",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "已签署",
+            "is_valid": false,
+            "needs_review": true,
+            "corrected_value": null,
+            "errors": [
+              {
+                "code": "required_missing",
+                "message": "必填字段不能为空",
+                "severity": "error",
+                "details": {}
+              }
+            ],
+            "warnings": []
+          }
+        ]
+      },
+      "key_value": {
+        "填写日期": "2024-01-15",
+        "姓名": "张三",
+        "手机号码": "13800138000",
+        "电子邮箱": "zhangsan@example.com",
+        "月薪": "10000.00",
+        "备注": "备注信息示例",
+        "已签署": false
+      }
+    },
+    {
+      "image_path": "test_input\\sample_form.jpg",
+      "template_name": "员工信息登记表",
+      "success": true,
+      "error_message": "",
+      "processing_time": 0.061064720153808594,
+      "ocr_result": {
+        "image_path": "test_input\\sample_form.jpg",
+        "success": true,
+        "error_message": "",
+        "processing_time": 0.0,
+        "metadata": {
+          "preprocess_success": true,
+          "preprocess_error": ""
+        },
+        "text_boxes": [
+          {
+            "text": "表单标题",
+            "bbox": [
+              413,
+              30,
+              200,
+              40
+            ],
+            "confidence": 0.95,
+            "page": 0
+          },
+          {
+            "text": "2024-01-15",
+            "bbox": [
+              100,
+              100,
+              150,
+              30
+            ],
+            "confidence": 0.9,
+            "page": 0
+          },
+          {
+            "text": "张三",
+            "bbox": [
+              100,
+              160,
+              100,
+              30
+            ],
+            "confidence": 0.88,
+            "page": 0
+          },
+          {
+            "text": "13800138000",
+            "bbox": [
+              100,
+              220,
+              140,
+              30
+            ],
+            "confidence": 0.92,
+            "page": 0
+          },
+          {
+            "text": "zhangsan@example.com",
+            "bbox": [
+              100,
+              280,
+              220,
+              30
+            ],
+            "confidence": 0.85,
+            "page": 0
+          },
+          {
+            "text": "10000.00",
+            "bbox": [
+              100,
+              340,
+              120,
+              30
+            ],
+            "confidence": 0.91,
+            "page": 0
+          },
+          {
+            "text": "备注信息示例",
+            "bbox": [
+              100,
+              400,
+              300,
+              60
+            ],
+            "confidence": 0.78,
+            "page": 0
+          }
+        ],
+        "fields": [
+          {
+            "field_name": "填写日期",
+            "field_type": "date",
+            "value": "2024-01-15",
+            "raw_value": "2024-01-15",
+            "confidence": 0.9,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "2024-01-15",
+                "bbox": [
+                  100,
+                  100,
+                  150,
+                  30
+                ],
+                "confidence": 0.9,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "姓名",
+            "field_type": "text",
+            "value": "张三",
+            "raw_value": "张三",
+            "confidence": 0.88,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "张三",
+                "bbox": [
+                  100,
+                  160,
+                  100,
+                  30
+                ],
+                "confidence": 0.88,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "手机号码",
+            "field_type": "phone",
+            "value": "13800138000",
+            "raw_value": "13800138000",
+            "confidence": 0.92,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "13800138000",
+                "bbox": [
+                  100,
+                  220,
+                  140,
+                  30
+                ],
+                "confidence": 0.92,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "电子邮箱",
+            "field_type": "email",
+            "value": "zhangsan@example.com",
+            "raw_value": "zhangsan@example.com",
+            "confidence": 0.85,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "zhangsan@example.com",
+                "bbox": [
+                  100,
+                  280,
+                  220,
+                  30
+                ],
+                "confidence": 0.85,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "月薪",
+            "field_type": "number",
+            "value": "10000.00",
+            "raw_value": "10000.00",
+            "confidence": 0.91,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "10000.00",
+                "bbox": [
+                  100,
+                  340,
+                  120,
+                  30
+                ],
+                "confidence": 0.91,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "备注",
+            "field_type": "text",
+            "value": "备注信息示例",
+            "raw_value": "备注信息示例",
+            "confidence": 0.78,
+            "checked": null,
+            "is_above_threshold": true,
+            "is_valid": true,
+            "text_boxes": [
+              {
+                "text": "备注信息示例",
+                "bbox": [
+                  100,
+                  400,
+                  300,
+                  60
+                ],
+                "confidence": 0.78,
+                "page": 0
+              }
+            ]
+          },
+          {
+            "field_name": "已签署",
+            "field_type": "checkbox",
+            "value": null,
+            "raw_value": null,
+            "confidence": 0.55,
+            "checked": false,
+            "is_above_threshold": false,
+            "is_valid": false,
+            "text_boxes": []
+          }
+        ],
+        "key_value": {
+          "填写日期": "2024-01-15",
+          "姓名": "张三",
+          "手机号码": "13800138000",
+          "电子邮箱": "zhangsan@example.com",
+          "月薪": "10000.00",
+          "备注": "备注信息示例",
+          "已签署": false
+        }
+      },
+      "validation": {
+        "document_path": "test_input\\sample_form.jpg",
+        "template_name": "员工信息登记表",
+        "is_valid": false,
+        "needs_review": true,
+        "overall_confidence": 0.8271428571428572,
+        "error_count": 1,
+        "warning_count": 1,
+        "processing_time": 0.0,
+        "metadata": {},
+        "fields": [
+          {
+            "field_name": "填写日期",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "姓名",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "手机号码",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "电子邮箱",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "月薪",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "备注",
+            "is_valid": true,
+            "needs_review": false,
+            "corrected_value": null,
+            "errors": [],
+            "warnings": []
+          },
+          {
+            "field_name": "已签署",
+            "is_valid": false,
+            "needs_review": true,
+            "corrected_value": null,
+            "errors": [
+              {
+                "code": "required_missing",
+                "message": "必填字段不能为空",
+                "severity": "error",
+                "details": {}
+              }
+            ],
+            "warnings": [
+              {
+                "code": "low_confidence",
+                "message": "识别置信度较低: 0.55 < 0.6",
+                "severity": "warning",
+                "details": {
+                  "confidence": 0.55,
+                  "threshold": 0.6
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "key_value": {
+        "填写日期": "2024-01-15",
+        "姓名": "张三",
+        "手机号码": "13800138000",
+        "电子邮箱": "zhangsan@example.com",
+        "月薪": "10000.00",
+        "备注": "备注信息示例",
+        "已签署": false
+      }
+    }
+  ]
+}

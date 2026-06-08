@@ -1,0 +1,136 @@
+{
+  "batch_id": "99506b32-759",
+  "summary": {
+    "total_count": 4,
+    "success_count": 4,
+    "failed_count": 0,
+    "success_rate": 1.0,
+    "duration_seconds": 0.2759537696838379
+  },
+  "results": [
+    {
+      "image_path": "test_input\\form_0.jpg",
+      "template_name": "员工信息登记表",
+      "success": true,
+      "fields": {
+        "填写日期": "2024-01-15",
+        "姓名": "张三",
+        "手机号码": "13800138000",
+        "电子邮箱": "zhangsan@example.com",
+        "月薪": "10000.00",
+        "备注": "备注信息示例",
+        "已签署": false
+      },
+      "confidences": {
+        "填写日期": 0.9,
+        "姓名": 0.88,
+        "手机号码": 0.92,
+        "电子邮箱": 0.85,
+        "月薪": 0.91,
+        "备注": 0.78,
+        "已签署": 0.8
+      },
+      "is_valid": false,
+      "needs_review": true,
+      "overall_confidence": 0.8628571428571429,
+      "errors": {
+        "已签署": [
+          "必填字段不能为空"
+        ]
+      }
+    },
+    {
+      "image_path": "test_input\\form_1.jpg",
+      "template_name": "员工信息登记表",
+      "success": true,
+      "fields": {
+        "填写日期": "2024-01-15",
+        "姓名": "张三",
+        "手机号码": "13800138000",
+        "电子邮箱": "zhangsan@example.com",
+        "月薪": "10000.00",
+        "备注": "备注信息示例",
+        "已签署": false
+      },
+      "confidences": {
+        "填写日期": 0.9,
+        "姓名": 0.88,
+        "手机号码": 0.92,
+        "电子邮箱": 0.85,
+        "月薪": 0.91,
+        "备注": 0.78,
+        "已签署": 0.8
+      },
+      "is_valid": false,
+      "needs_review": true,
+      "overall_confidence": 0.8628571428571429,
+      "errors": {
+        "已签署": [
+          "必填字段不能为空"
+        ]
+      }
+    },
+    {
+      "image_path": "test_input\\form_2.jpg",
+      "template_name": "员工信息登记表",
+      "success": true,
+      "fields": {
+        "填写日期": "2024-01-15",
+        "姓名": "张三",
+        "手机号码": "13800138000",
+        "电子邮箱": "zhangsan@example.com",
+        "月薪": "10000.00",
+        "备注": "备注信息示例",
+        "已签署": false
+      },
+      "confidences": {
+        "填写日期": 0.9,
+        "姓名": 0.88,
+        "手机号码": 0.92,
+        "电子邮箱": 0.85,
+        "月薪": 0.91,
+        "备注": 0.78,
+        "已签署": 0.8
+      },
+      "is_valid": false,
+      "needs_review": true,
+      "overall_confidence": 0.8628571428571429,
+      "errors": {
+        "已签署": [
+          "必填字段不能为空"
+        ]
+      }
+    },
+    {
+      "image_path": "test_input\\sample_form.jpg",
+      "template_name": "员工信息登记表",
+      "success": true,
+      "fields": {
+        "填写日期": "2024-01-15",
+        "姓名": "张三",
+        "手机号码": "13800138000",
+        "电子邮箱": "zhangsan@example.com",
+        "月薪": "10000.00",
+        "备注": "备注信息示例",
+        "已签署": false
+      },
+      "confidences": {
+        "填写日期": 0.9,
+        "姓名": 0.88,
+        "手机号码": 0.92,
+        "电子邮箱": 0.85,
+        "月薪": 0.91,
+        "备注": 0.78,
+        "已签署": 0.55
+      },
+      "is_valid": false,
+      "needs_review": true,
+      "overall_confidence": 0.8271428571428572,
+      "errors": {
+        "已签署": [
+          "必填字段不能为空"
+        ]
+      }
+    }
+  ]
+}
